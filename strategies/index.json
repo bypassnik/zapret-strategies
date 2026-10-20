@@ -1,6 +1,12 @@
 {
   "versions": [
     {
+      "release": "1.10.4",
+      "parsedAt": "2026-10-20",
+      "strategiesCount": 22,
+      "bundle": "bundles/1.10.4.tar.xz"
+    },
+    {
       "release": "1.10.3",
       "parsedAt": "2026-09-20",
       "strategiesCount": 22,
