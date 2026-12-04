@@ -1,0 +1,79 @@
+{
+  "source": "Flowseal/zapret-discord-youtube",
+  "parsedAt": "2026-12-04",
+  "release": "2.0.0",
+  "strategies": [
+    {
+      "title": "general (ALT)"
+    },
+    {
+      "title": "general (ALT10)"
+    },
+    {
+      "title": "general (ALT11)"
+    },
+    {
+      "title": "general (ALT12)"
+    },
+    {
+      "title": "general (ALT13)"
+    },
+    {
+      "title": "general (ALT14)"
+    },
+    {
+      "title": "general (ALT2)"
+    },
+    {
+      "title": "general (ALT3)"
+    },
+    {
+      "title": "general (ALT4)"
+    },
+    {
+      "title": "general (ALT5)"
+    },
+    {
+      "title": "general (ALT6)"
+    },
+    {
+      "title": "general (ALT7)"
+    },
+    {
+      "title": "general (ALT8)"
+    },
+    {
+      "title": "general (ALT9)"
+    },
+    {
+      "title": "general (EXP)"
+    },
+    {
+      "title": "general (FAKE TLS AUTO ALT)"
+    },
+    {
+      "title": "general (FAKE TLS AUTO ALT2)"
+    },
+    {
+      "title": "general (FAKE TLS AUTO ALT3)"
+    },
+    {
+      "title": "general (FAKE TLS AUTO ALT4)"
+    },
+    {
+      "title": "general (FAKE TLS AUTO)"
+    },
+    {
+      "title": "general (SIMPLE FAKE ALT)"
+    },
+    {
+      "title": "general (SIMPLE FAKE ALT2)"
+    },
+    {
+      "title": "general (SIMPLE FAKE)"
+    },
+    {
+      "title": "general"
+    }
+  ]
+}
